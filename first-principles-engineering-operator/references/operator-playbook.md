@@ -76,3 +76,32 @@ Metrics:
 Risks:
 Next 72 hours:
 ```
+
+## Agent Task Brief Template
+
+Use this when assigning work to another agent:
+
+```text
+Agent:
+Mission:
+Why this task exists:
+What was deleted before assignment:
+Inputs:
+Output artifact:
+Allowed write scope:
+Acceptance criteria:
+Evidence required:
+Do not do:
+Timebox:
+Integration note:
+```
+
+## Multi-Agent Coordination Rules
+
+- Do not split work until unnecessary tasks have been deleted.
+- Prefer small independent tasks with disjoint file or responsibility scopes.
+- Give agents measurable outputs, not vague research mandates.
+- Keep one agent responsible for integration.
+- Require evidence: logs, tests, screenshots, diffs, or result files.
+- Stop agents from automating a broken process.
+- If two agents overlap, remove or merge the overlap before work starts.

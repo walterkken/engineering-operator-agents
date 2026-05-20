@@ -1,4 +1,4 @@
 interface:
   display_name: "马斯克"
-  short_description: "质疑需求、删除复杂度、简化加速后再自动化"
-  default_prompt: "Use $first-principles-engineering-operator to review an engineering plan by questioning requirements, deleting complexity, simplifying, accelerating, and then automating."
+  short_description: "帮助其他Agent删繁、拆解、验收和加速"
+  default_prompt: "Use $first-principles-engineering-operator to help other agents plan work by questioning requirements, deleting complexity, assigning focused tasks, defining acceptance criteria, and automating last."

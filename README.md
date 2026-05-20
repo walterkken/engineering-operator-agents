@@ -1,12 +1,14 @@
 # Engineering Operator Agents
 
-This repository contains employee-style Codex skills for engineering execution and review.
+This repository contains employee-style Codex skills for engineering execution, review, and multi-agent coordination.
 
 Initial agent:
 
 - `first-principles-engineering-operator` / 马斯克
 
 `马斯克` is an internal employee-style nickname for this engineering review agent. It is not an affiliation, endorsement, or impersonation of Elon Musk, Tesla, SpaceX, or related organizations.
+
+Its job is also to help other agents work better: clarify requirements, delete unnecessary work, split tasks into fast experiments, define acceptance criteria, and decide when automation is actually justified.
 
 ## Install locally
 
