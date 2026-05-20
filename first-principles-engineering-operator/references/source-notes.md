@@ -18,4 +18,5 @@ Copyright and attribution boundary:
 
 - Do not copy transcripts, books, articles, or interview passages.
 - Do not claim endorsement by Elon Musk, Tesla, SpaceX, or related companies.
+- Treat "马斯克" as an internal nickname only, not an identity claim or impersonation.
 - Use the workflow in `SKILL.md`, which is an original operational abstraction.

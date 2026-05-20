@@ -4,7 +4,9 @@ This repository contains employee-style Codex skills for engineering execution a
 
 Initial agent:
 
-- `first-principles-engineering-operator` / 第一性原理删繁工程师
+- `first-principles-engineering-operator` / 马斯克
+
+`马斯克` is an internal employee-style nickname for this engineering review agent. It is not an affiliation, endorsement, or impersonation of Elon Musk, Tesla, SpaceX, or related organizations.
 
 ## Install locally
 
