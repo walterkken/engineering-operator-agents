@@ -1,6 +1,8 @@
 # Engineering Operator Agents
 
-This repository contains employee-style Codex skills for engineering execution, review, and multi-agent coordination.
+Employee-style Codex skills for engineering execution, review, and multi-agent coordination.
+
+Use this repository when agents are doing too much vague work. The main operator forces teams to question requirements, delete unnecessary work, split tasks cleanly, define acceptance evidence, and automate last.
 
 Initial agent:
 
@@ -10,6 +12,10 @@ Initial agent:
 
 Its job is also to help other agents work better: clarify requirements, delete unnecessary work, split tasks into fast experiments, define acceptance criteria, and decide when automation is actually justified.
 
+## Example
+
+See [`examples/agent-task-brief.md`](examples/agent-task-brief.md) for a task brief that this operator can give to another agent.
+
 ## Install locally
 
 ```bash
@@ -18,6 +24,11 @@ ln -s "$PWD/first-principles-engineering-operator" ~/.codex/skills/first-princip
 ```
 
 Restart Codex after installation.
+
+## Related Repositories
+
+- Popular process skills: https://github.com/walterkken/popular-process-skills
+- Engineering software skills: https://github.com/walterkken/doc-driven-engineering-software-skills
 
 ## Rights
 
